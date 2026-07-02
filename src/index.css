@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-crimson: #ae1747;
+  --color-sunset: #ffaa33;
+  --color-peach: #ffca85;
+  --color-mint: #9be8df;
+  --color-cream: #fff8f0;
+  --color-ink: #1a1416;
+  --font-sans: 'Heebo', system-ui, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body { @apply bg-white text-ink font-sans antialiased; }
